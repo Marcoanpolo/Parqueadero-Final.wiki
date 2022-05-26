@@ -1,4 +1,4 @@
-##Identificación
+## Identificación
 
 | Campo | Información |
 | -----| ---- |
@@ -13,7 +13,7 @@
 | Postcondiciones | N/A |
 | Mockup|![image](https://user-images.githubusercontent.com/101824332/169351779-5cdc1f47-721d-4496-a92a-5824b76e0ebc.png) |
 
-##Flujo
+## Flujo
 
 | Actor | Sistema |
 | -----| ---- |
@@ -25,7 +25,7 @@
 | | 6. Guardar la fecha, hora y placa en el sistema. |
 | | 7. Generar el mensaje de cupo disponible u ocupado. |
 
-##Excepciones
+## Excepciones
 
 | Paso | Solución |
 | -----| ---- |
